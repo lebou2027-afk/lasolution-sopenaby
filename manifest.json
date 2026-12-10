@@ -1,0 +1,30 @@
+{
+  "name": "SOPE NABY - Quincaillerie La Solution",
+  "short_name": "SOPE NABY",
+  "description": "Quincaillerie La Solution - Vente Tous Matériaux de Construction - Marché Sandaga - Livraison Gratuite",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a2e17",
+  "theme_color": "#0a2e17",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
